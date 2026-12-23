@@ -60,9 +60,9 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1798 ms (beats 10.62%)  
-**Memory:** 19.5 MB (beats 92.12%)  
-**Submitted:** 2026-12-23T15:13:51.955Z  
+**Runtime:** 1468 ms (beats 29.59%)  
+**Memory:** 19.5 MB (beats 97.61%)  
+**Submitted:** 2026-12-23T15:15:55.694Z  
 
 ```py
 class Solution:
