@@ -61,7 +61,7 @@ Example of Insufficient Funds
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T15:07:49.933Z  
+**Submitted:** 2026-12-23T15:11:07.944Z  
 
 ```py
 x,y=input().split()
